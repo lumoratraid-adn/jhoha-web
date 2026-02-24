@@ -66,10 +66,10 @@ export function FeaturedCategories() {
                 src={cat.image}
                 alt={cat.title}
                 fill
-                className="object-cover transition-transform duration-500 group-active:scale-105"
+                className="object-cover object-[center_30%] transition-transform duration-500 group-active:scale-105"
                 sizes="50vw"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-primary/70 via-primary/10 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-primary/50 via-primary/5 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-3">
                 <h3 className="text-[11px] font-sans font-semibold text-primary-foreground tracking-wide uppercase">
                   {cat.title}
@@ -90,10 +90,10 @@ export function FeaturedCategories() {
                 src={cat.image}
                 alt={cat.title}
                 fill
-                className="object-cover transition-transform duration-700 group-hover:scale-105"
+                className="object-cover object-[center_30%] transition-transform duration-700 group-hover:scale-105"
                 sizes="33vw"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-primary/40 via-transparent to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-6 flex items-end justify-between">
                 <div>
                   <p className="text-[10px] tracking-[0.2em] uppercase text-primary-foreground/60 font-sans">

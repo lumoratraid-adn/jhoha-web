@@ -86,7 +86,7 @@ export default function CollectionsPage() {
               src="/images/product-5.png"
               alt="JOOHAA LUXE Collections"
               fill
-              className="object-cover object-top"
+              className="object-cover object-[center_30%]"
               sizes="100vw"
               priority
             />
@@ -108,7 +108,7 @@ export default function CollectionsPage() {
             src="/images/product-5.png"
             alt="JOOHAA LUXE Collections"
             fill
-            className="object-cover object-top"
+            className="object-cover object-[center_30%]"
             sizes="100vw"
             priority
           />

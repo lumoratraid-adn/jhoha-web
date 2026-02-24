@@ -75,10 +75,6 @@ export default function ProductDetailPage() {
   const [wishlisted, setWishlisted] = useState(false)
   const [openAccordion, setOpenAccordion] = useState<string | null>("description")
 
-  const discount = Math.round(
-    ((product.originalPrice - product.price) / product.originalPrice) * 100
-  )
-
   return (
     <main>
       <Header />
@@ -107,11 +103,10 @@ export default function ProductDetailPage() {
                   <button
                     key={i}
                     onClick={() => setSelectedImage(i)}
-                    className={`flex-shrink-0 w-16 h-20 lg:w-20 lg:h-24 rounded-md overflow-hidden border-2 transition-colors ${
-                      selectedImage === i
-                        ? "border-accent"
-                        : "border-transparent hover:border-border"
-                    }`}
+                    className={`flex-shrink-0 w-16 h-20 lg:w-20 lg:h-24 rounded-md overflow-hidden border-2 transition-colors ${selectedImage === i
+                      ? "border-accent"
+                      : "border-transparent hover:border-border"
+                      }`}
                   >
                     <Image
                       src={img}
@@ -154,9 +149,6 @@ export default function ProductDetailPage() {
                 <span className="text-base text-muted-foreground line-through font-sans">
                   Rs. {product.originalPrice.toLocaleString("en-IN")}
                 </span>
-                <span className="bg-accent/10 text-accent text-xs font-medium px-2.5 py-1 rounded-full font-sans">
-                  {discount}% OFF
-                </span>
               </div>
 
               <p className="text-xs text-muted-foreground font-sans mt-2">
@@ -178,11 +170,10 @@ export default function ProductDetailPage() {
                     <button
                       key={size}
                       onClick={() => setSelectedSize(size)}
-                      className={`w-14 h-12 rounded-lg text-sm font-sans font-medium transition-all ${
-                        selectedSize === size
-                          ? "bg-primary text-primary-foreground"
-                          : "bg-secondary text-foreground hover:border-foreground/20 border border-border"
-                      }`}
+                      className={`w-14 h-12 rounded-lg text-sm font-sans font-medium transition-all ${selectedSize === size
+                        ? "bg-primary text-primary-foreground"
+                        : "bg-secondary text-foreground hover:border-foreground/20 border border-border"
+                        }`}
                     >
                       {size}
                     </button>
@@ -223,17 +214,15 @@ export default function ProductDetailPage() {
                 </button>
                 <button
                   onClick={() => setWishlisted(!wishlisted)}
-                  className={`w-14 flex items-center justify-center border rounded-lg transition-colors ${
-                    wishlisted
-                      ? "border-accent bg-accent/5"
-                      : "border-border hover:border-foreground/20"
-                  }`}
+                  className={`w-14 flex items-center justify-center border rounded-lg transition-colors ${wishlisted
+                    ? "border-accent bg-accent/5"
+                    : "border-border hover:border-foreground/20"
+                    }`}
                   aria-label={wishlisted ? "Remove from wishlist" : "Add to wishlist"}
                 >
                   <Heart
-                    className={`w-5 h-5 ${
-                      wishlisted ? "fill-accent text-accent" : "text-foreground/60"
-                    }`}
+                    className={`w-5 h-5 ${wishlisted ? "fill-accent text-accent" : "text-foreground/60"
+                      }`}
                   />
                 </button>
               </div>
@@ -313,9 +302,8 @@ export default function ProductDetailPage() {
                     >
                       {section.title}
                       <ChevronDown
-                        className={`w-4 h-4 text-muted-foreground transition-transform ${
-                          openAccordion === section.id ? "rotate-180" : ""
-                        }`}
+                        className={`w-4 h-4 text-muted-foreground transition-transform ${openAccordion === section.id ? "rotate-180" : ""
+                          }`}
                       />
                     </button>
                     {openAccordion === section.id && (

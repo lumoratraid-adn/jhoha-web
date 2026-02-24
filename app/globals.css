@@ -110,3 +110,30 @@
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+/* Luxury animations for Hero Section */
+@keyframes ken-burns {
+  0% { transform: scale(1) translate(0, 0); }
+  100% { transform: scale(1.15) translate(-2%, -2%); }
+}
+
+@keyframes slide-up {
+  0% { transform: translateY(100%); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 1; filter: brightness(1); }
+  50% { opacity: 0.8; filter: brightness(1.2); }
+}
+
+.animate-ken-burns {
+  animation: ken-burns 20s infinite alternate ease-in-out;
+}
+
+.animate-slide-up {
+  animation: slide-up 1.2s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 4s infinite ease-in-out;
+}

@@ -28,9 +28,6 @@ export function ProductCard({
   rating = 4.5,
 }: ProductCardProps) {
   const [wishlisted, setWishlisted] = useState(false)
-  const discount = originalPrice
-    ? Math.round(((originalPrice - price) / originalPrice) * 100)
-    : 0
 
   return (
     <div className="group relative">
@@ -61,11 +58,6 @@ export function ProductCard({
                 {badge}
               </span>
             )}
-            {discount > 0 && (
-              <span className="bg-accent text-accent-foreground text-[9px] md:text-[10px] tracking-wider uppercase px-2 md:px-2.5 py-1 md:py-1.5 rounded-full font-sans font-medium">
-                -{discount}%
-              </span>
-            )}
           </div>
 
           {/* Desktop Quick View */}
@@ -83,15 +75,13 @@ export function ProductCard({
           e.preventDefault()
           setWishlisted(!wishlisted)
         }}
-        className={`absolute top-2 right-2 md:top-3 md:right-3 w-8 h-8 md:w-9 md:h-9 bg-card/80 backdrop-blur-sm rounded-full flex items-center justify-center transition-all duration-200 md:opacity-0 md:group-hover:opacity-100 active:scale-90 ${
-          wishlisted ? "md:opacity-100" : ""
-        }`}
+        className={`absolute top-2 right-2 md:top-3 md:right-3 w-8 h-8 md:w-9 md:h-9 bg-card/80 backdrop-blur-sm rounded-full flex items-center justify-center transition-all duration-200 md:opacity-0 md:group-hover:opacity-100 active:scale-90 ${wishlisted ? "md:opacity-100" : ""
+          }`}
         aria-label={wishlisted ? "Remove from wishlist" : "Add to wishlist"}
       >
         <Heart
-          className={`w-3.5 h-3.5 md:w-4 md:h-4 transition-colors ${
-            wishlisted ? "fill-red-500 text-red-500" : "text-foreground/50"
-          }`}
+          className={`w-3.5 h-3.5 md:w-4 md:h-4 transition-colors ${wishlisted ? "fill-red-500 text-red-500" : "text-foreground/50"
+            }`}
         />
       </button>
 

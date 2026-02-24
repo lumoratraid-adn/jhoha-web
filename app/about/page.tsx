@@ -15,7 +15,7 @@ export default function AboutPage() {
             src="/images/product-4.png"
             alt="About JOOHAA LUXE"
             fill
-            className="object-cover object-top"
+            className="object-cover object-[center_30%]"
             sizes="100vw"
             priority
           />
@@ -38,15 +38,15 @@ export default function AboutPage() {
             Where Comfort Meets Elegance
           </h2>
           <p className="mt-6 text-muted-foreground text-base leading-relaxed font-sans">
-            JOOHAA LUXE was born from a simple belief: every woman deserves to feel 
-            beautiful, even in the quiet moments of her day. We create premium nightwear 
-            that blends luxurious imported rayon with timeless design, offering pieces that 
+            JOOHAA LUXE was born from a simple belief: every woman deserves to feel
+            beautiful, even in the quiet moments of her day. We create premium nightwear
+            that blends luxurious imported rayon with timeless design, offering pieces that
             are as elegant as they are comfortable.
           </p>
           <p className="mt-4 text-muted-foreground text-base leading-relaxed font-sans">
-            Each piece in our collection is thoughtfully designed with attention to detail -- 
-            from the softness of the fabric to the beauty of every print. Our maxi nighties 
-            and kaftans are more than sleepwear; they are a statement of self-care and 
+            Each piece in our collection is thoughtfully designed with attention to detail --
+            from the softness of the fabric to the beauty of every print. Our maxi nighties
+            and kaftans are more than sleepwear; they are a statement of self-care and
             refined taste.
           </p>
         </div>
@@ -89,13 +89,13 @@ export default function AboutPage() {
       {/* Image band */}
       <section className="grid grid-cols-3 h-[30vh] lg:h-[40vh]">
         <div className="relative overflow-hidden">
-          <Image src="/images/product-2.png" alt="JOOHAA LUXE collection" fill className="object-cover" sizes="33vw" />
+          <Image src="/images/product-2.png" alt="JOOHAA LUXE collection" fill className="object-cover object-[center_30%]" sizes="33vw" />
         </div>
         <div className="relative overflow-hidden">
-          <Image src="/images/product-5.png" alt="JOOHAA LUXE collection" fill className="object-cover" sizes="33vw" />
+          <Image src="/images/product-5.png" alt="JOOHAA LUXE collection" fill className="object-cover object-[center_30%]" sizes="33vw" />
         </div>
         <div className="relative overflow-hidden">
-          <Image src="/images/product-6.png" alt="JOOHAA LUXE collection" fill className="object-cover" sizes="33vw" />
+          <Image src="/images/product-6.png" alt="JOOHAA LUXE collection" fill className="object-cover object-[center_30%]" sizes="33vw" />
         </div>
       </section>
 

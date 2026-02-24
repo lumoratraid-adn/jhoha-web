@@ -44,7 +44,7 @@ export function ContactBanner() {
             src="/images/product-5.png"
             alt="JOOHAA LUXE - Contact us"
             fill
-            className="object-cover object-top"
+            className="object-cover object-[center_30%]"
             sizes="50vw"
           />
         </div>

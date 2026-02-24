@@ -11,10 +11,10 @@ export function EditorialSection() {
             src="/images/product-6.png"
             alt="Black dahlia floral maxi nighty - JOOHAA LUXE"
             fill
-            className="object-cover object-top"
+            className="object-cover object-[center_30%]"
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-primary/55 via-primary/10 to-transparent" />
           <div className="absolute bottom-0 left-0 right-0 p-5">
             <div className="w-6 h-px bg-accent mb-3" />
             <h2 className="font-serif text-xl text-primary-foreground tracking-tight leading-tight">
@@ -40,7 +40,7 @@ export function EditorialSection() {
             src="/images/product-6.png"
             alt="Black dahlia floral maxi nighty - JOOHAA LUXE"
             fill
-            className="object-cover object-top"
+            className="object-cover object-[center_30%]"
             sizes="50vw"
           />
         </div>

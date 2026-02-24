@@ -33,7 +33,7 @@ export default function ContactPage() {
             src="/images/product-3.png"
             alt="Contact JOOHAA LUXE"
             fill
-            className="object-cover object-top"
+            className="object-cover object-[center_30%]"
             sizes="100vw"
             priority
           />
@@ -64,7 +64,7 @@ export default function ContactPage() {
               We are here to help
             </h2>
             <p className="mt-4 text-muted-foreground text-base leading-relaxed font-sans max-w-md">
-              Whether you need help choosing the right size, have questions about our fabrics, 
+              Whether you need help choosing the right size, have questions about our fabrics,
               or want to place a bulk order, our team is ready to assist.
             </p>
 
@@ -99,9 +99,9 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h3 className="text-sm font-medium text-foreground font-sans">Instagram</h3>
-                  <a 
-                    href="https://www.instagram.com/joohaa__luxe" 
-                    target="_blank" 
+                  <a
+                    href="https://www.instagram.com/joohaa__luxe"
+                    target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm text-muted-foreground mt-0.5 font-sans hover:text-foreground transition-colors"
                   >

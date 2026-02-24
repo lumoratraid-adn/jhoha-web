@@ -1,35 +1,43 @@
 "use client"
 
+import Image from "next/image"
 import Link from "next/link"
 
 const categories = [
-  { label: "Round Neck", short: "RN" },
-  { label: "Pajama Set", short: "PS" },
-  { label: "V Neck - Full Length", short: "VF" },
-  { label: "Normal Nighty", short: "NN" },
-  { label: "Full Sleeves", short: "FS" },
-  { label: "V Neck - Ankle", short: "VA" },
-  { label: "Feeding Friendly", short: "FF" },
-  { label: "Lace Detailed", short: "LD" },
+  { label: "Round Neck", short: "RN", image: "/images/product-1.png" },
+  { label: "Pajama Set", short: "PS", image: "/images/product-4.png" },
+  { label: "V Neck Full", short: "VF", image: "/images/product-6.png" },
+  { label: "Normal Nighty", short: "NN", image: "/images/product-3.png" },
+  { label: "Full Sleeves", short: "FS", image: "/images/product-5.png" },
+  { label: "V Neck Ankle", short: "VA", image: "/images/product-2.png" },
+  { label: "Feeding Friendly", short: "FF", image: "/images/product-7.png" },
+  { label: "Lace Detailed", short: "LD", image: "/images/product-8.png" },
 ]
 
 export function CategoryChips() {
   return (
     <section className="py-4 md:py-8 md:px-12">
       <div className="max-w-7xl mx-auto">
-        {/* Mobile - Horizontal scroll with icon circles */}
+        {/* Mobile - Horizontal scroll with REAL product image circles */}
         <div className="md:hidden">
-          <div className="flex gap-5 overflow-x-auto scrollbar-hide pb-1 px-4">
+          <div className="flex gap-4 overflow-x-auto scrollbar-hide pb-2 px-4">
             {categories.map((cat) => (
               <Link
                 key={cat.label}
                 href={`/shop?category=${encodeURIComponent(cat.label.toLowerCase())}`}
-                className="flex flex-col items-center gap-1.5 flex-shrink-0 group"
+                className="flex flex-col items-center gap-2 flex-shrink-0 group"
               >
-                <div className="w-14 h-14 rounded-full bg-secondary border-2 border-border/50 flex items-center justify-center text-sm font-serif font-semibold text-accent group-hover:bg-accent/10 group-hover:border-accent/40 transition-all duration-200">
-                  {cat.short}
+                {/* Circle with real product image */}
+                <div className="w-16 h-16 rounded-full overflow-hidden border-2 border-accent/30 group-hover:border-accent transition-all duration-200 shadow-md relative bg-secondary">
+                  <Image
+                    src={cat.image}
+                    alt={cat.label}
+                    fill
+                    className="object-cover object-[center_30%] group-hover:scale-110 transition-transform duration-300"
+                    sizes="64px"
+                  />
                 </div>
-                <span className="text-[10px] font-sans text-foreground/60 text-center w-[60px] leading-tight line-clamp-2">
+                <span className="text-[10px] font-sans text-foreground/60 text-center w-[64px] leading-tight line-clamp-2 group-hover:text-accent transition-colors">
                   {cat.label}
                 </span>
               </Link>
